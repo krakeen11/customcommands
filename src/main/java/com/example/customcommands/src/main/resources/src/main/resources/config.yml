@@ -1,0 +1,27 @@
+# Плейсхолдеры: %player%, %displayname%, %world%, %online%
+# Цвета: &a &b &c &e &l и т.д.
+
+commands:
+
+  discord:
+    sound: none
+    messages:
+      - "&9&lDiscord"
+      - "&7Наш сервер: &bdiscord.gg/example"
+
+  rules:
+    sound: ENTITY_PLAYER_LEVELUP
+    messages:
+      - "&e&lПравила сервера"
+      - "&71. Без читов и багов"
+      - "&72. Уважай других игроков"
+      - "&73. Реклама запрещена"
+      - "&7Приятной игры, &a%player%&7!"
+
+  info:
+    sound: none
+    messages:
+      - "&6&lИнформация"
+      - "&7Мир: &f%world%"
+      - "&7Онлайн: &a%online%"
+      - "&7Ник: &f%displayname%"
